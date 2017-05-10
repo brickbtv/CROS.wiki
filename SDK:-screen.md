@@ -1,5 +1,3 @@
-# SDK ref
-
 ## Screen SDK
 Screen SDK operates mostly with `Canvas `structure: 
 ```cpp
