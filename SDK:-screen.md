@@ -1,4 +1,3 @@
-## Screen SDK
 Screen SDK operates mostly with `Canvas `structure: 
 ```cpp
 typedef struct Canvas{
