@@ -17,14 +17,14 @@ List of screen colors are defined like:
 
 ```cpp
 typedef enum CanvasColor{
-	SCR_COLOR_BLACK = 0x0, 
-	SCR_COLOR_BLUE 	= 0x1, 
-	SCR_COLOR_GREEN = 0x2, 
-	SCR_COLOR_CYAN 	= 0x3, 
-	SCR_COLOR_RED 	= 0x4, 
-	SCR_COLOR_MAGNETA = 0x5, 
-	SCR_COLOR_BROWN = 0x6, 
-	SCR_COLOR_WHITE = 0x7 
+	CANVAS_COLOR_BLACK = 0x0, 
+	CANVAS_COLOR_BLUE 	= 0x1, 
+	CANVAS_COLOR_GREEN = 0x2, 
+	CANVAS_COLOR_CYAN 	= 0x3, 
+	CANVAS_COLOR_RED 	= 0x4, 
+	CANVAS_COLOR_MAGNETA = 0x5, 
+	CANVAS_COLOR_BROWN = 0x6, 
+	CANVAS_COLOR_WHITE = 0x7 
 } CanvasColor;
 ```
 All following functions use Canvas or change his fields, and used to:
